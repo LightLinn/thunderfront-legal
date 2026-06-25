@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thunderfront 隱私權政策</title>
+  <style>
+    :root {
+      --color-text: #1a1a1a;
+      --color-muted: #555;
+      --color-rule: #e3e3e3;
+      --max: 760px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75;
+      color: var(--color-text);
+      background: #fff;
+    }
+    main { max-width: var(--max); margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2.5rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--color-rule); }
+    .meta { color: var(--color-muted); font-size: 0.9rem; margin-bottom: 2rem; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.35rem 0; }
+    a { color: #1558d6; }
+    .limited-use { background: #f6f8fa; border-left: 4px solid #1558d6; padding: 1rem 1.25rem; border-radius: 4px; }
+    code { background: #f0f0f0; padding: 0.1rem 0.35rem; border-radius: 3px; font-size: 0.9em; }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--color-rule); color: var(--color-muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Thunderfront 隱私權政策</h1>
+    <p class="meta">生效日期：2026 年 6 月 25 日　|　最後更新：2026 年 6 月 25 日</p>
+
+    <p>
+      Thunderfront（以下稱「本服務」、「我們」）是一個協助商家代管其 Google 商家檔案（Google Business Profile）的軟體服務平台。
+      本政策說明我們在您使用本服務時，如何蒐集、使用、儲存與保護您的資料，以及您所擁有的權利。
+      使用本服務即表示您同意本政策所述之資料實務。
+    </p>
+
+    <h2>1. 服務提供者與聯絡方式</h2>
+    <ul>
+      <li>服務名稱：Thunderfront</li>
+      <li>營運主體：Thunder Innovation Co.</li>
+      <li>聯絡信箱：<a href="mailto:foug7201@gmail.com">foug7201@gmail.com</a></li>
+      <li>官方網站：<a href="https://www.thunderfront.co">https://www.thunderfront.co</a></li>
+    </ul>
+
+    <h2>2. 我們蒐集與存取的資料</h2>
+    <p>當您授權本服務連結您的 Google 帳戶後，我們會透過 Google API 在您授予的權限範圍內存取下列資料：</p>
+    <ul>
+      <li><strong>Google 商家檔案資料</strong>（透過 <code>https://www.googleapis.com/auth/business.manage</code> 範圍）：包含商家帳戶與地點資訊、營業時間、地址、聯絡方式、屬性、貼文、顧客評論與回覆、以及商家成效指標（曝光、來電、路線查詢、搜尋字詞等）。</li>
+      <li><strong>OAuth 授權憑證</strong>：用以代您存取上述資料的存取權杖（Access Token）與更新權杖（Refresh Token）。</li>
+      <li><strong>帳戶基本資料</strong>：您於本服務註冊或登入時提供的識別資訊（如電子郵件、顯示名稱）。</li>
+    </ul>
+    <p>我們<strong>僅在您明確授權</strong>的情況下存取上述 Google 使用者資料，且絕不在未經授權的情況下修改任何資料。</p>
+
+    <h2>3. 我們如何使用這些資料</h2>
+    <p>我們存取的 Google 使用者資料僅用於對您提供與改善代管功能，包括：</p>
+    <ul>
+      <li>代您建立、排程與發布商家貼文；</li>
+      <li>讀取並協助您回覆顧客評論；</li>
+      <li>更新商家地點資訊（營業時間、地址、屬性等）；</li>
+      <li>彙整並呈現跨地點的商家成效報表。</li>
+    </ul>
+    <p>我們<strong>不會</strong>將您的 Google 使用者資料用於廣告投放、出售或非經您同意的任何其他目的。</p>
+
+    <h2>4. Google API 服務使用者資料政策（Limited Use）</h2>
+    <div class="limited-use">
+      <p>
+        本服務對於透過 Google API 取得之資訊的使用與移轉，均遵守
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 服務使用者資料政策</a>，
+        包含其中的「有限使用（Limited Use）」要求。
+      </p>
+      <p style="margin-bottom:0">
+        <em>Thunderfront's use and transfer of information received from Google APIs to any other app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.</em>
+      </p>
+    </div>
+
+    <h2>5. 資料儲存與安全</h2>
+    <ul>
+      <li>所有 OAuth 權杖在資料庫中均以<strong>加密形式</strong>儲存（AES-256-GCM），絕不以明文保存，亦絕不在前端或用戶端暴露。</li>
+      <li>資料傳輸全程透過 HTTPS/TLS 加密。</li>
+      <li>本服務採多租戶隔離設計，各商家資料以租戶識別碼嚴格隔離，不同商家之間無法互相存取。</li>
+      <li>權杖交換（token exchange）一律於後端伺服器進行，用戶端密鑰（Client Secret）不會外洩。</li>
+    </ul>
+
+    <h2>6. 資料分享與揭露</h2>
+    <p>我們<strong>不會販售</strong>您的個人資料或 Google 使用者資料。僅在下列情況下揭露：</p>
+    <ul>
+      <li>取得您的明確同意；</li>
+      <li>為提供服務所必需之受託處理者（例如雲端代管、資料庫服務供應商），且其受合約保密義務拘束；</li>
+      <li>法律、法院命令或主管機關依法要求；</li>
+      <li>為偵測、防止或處理詐欺、安全或技術問題。</li>
+    </ul>
+
+    <h2>7. 資料保留與刪除</h2>
+    <ul>
+      <li>我們僅在提供服務所需期間內保留您的資料。</li>
+      <li>您可隨時於 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 帳戶權限頁面</a> 撤銷本服務的存取授權；撤銷後我們將停止存取並刪除相關 OAuth 權杖。</li>
+      <li>您可來信 <a href="mailto:foug7201@gmail.com">foug7201@gmail.com</a> 要求刪除您的帳戶與相關資料，我們將於合理期間內處理。</li>
+    </ul>
+
+    <h2>8. 第三方服務</h2>
+    <p>
+      本服務整合 Google Business Profile 相關 API。您透過本服務管理的商家資料同時受
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a> 規範。
+    </p>
+
+    <h2>9. 兒童隱私</h2>
+    <p>本服務為商業用途，並非針對未滿 13 歲之兒童設計，我們不會在知情下蒐集兒童之個人資料。</p>
+
+    <h2>10. 政策變更</h2>
+    <p>我們可能不時更新本政策。重大變更將於本頁公告並更新「最後更新」日期，必要時另行通知。</p>
+
+    <h2>11. 聯絡我們</h2>
+    <p>對本政策有任何疑問，請來信：<a href="mailto:foug7201@gmail.com">foug7201@gmail.com</a>。</p>
+
+    <footer>© 2026 Thunderfront. 準據法：中華民國（台灣）法律。</footer>
+  </main>
+</body>
+</html>

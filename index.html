@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thunderfront</title>
+  <style>
+    :root { --text: #1a1a1a; --muted: #555; --accent: #1558d6; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: -apple-system, "Helvetica Neue", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text); background: #fafafa; line-height: 1.7;
+    }
+    main { max-width: 540px; padding: 2rem 1.5rem; text-align: center; }
+    h1 { font-size: 2.4rem; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    p.tagline { color: var(--muted); margin: 0 0 2.5rem; }
+    nav { display: flex; flex-direction: column; gap: 0.75rem; }
+    a.card {
+      display: block; padding: 0.95rem 1.25rem; border: 1px solid #e3e3e3; border-radius: 10px;
+      text-decoration: none; color: var(--text); background: #fff; transition: border-color .15s, transform .15s;
+    }
+    a.card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    a.home { color: var(--accent); display: inline-block; margin-top: 2rem; font-size: 0.9rem; }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Thunderfront</h1>
+    <p class="tagline">Google 商家檔案代管平台 · Thunder Innovation Co.</p>
+    <nav>
+      <a class="card" href="./privacy-policy.html">隱私權政策 · Privacy Policy</a>
+      <a class="card" href="./terms-of-service.html">服務條款 · Terms of Service</a>
+    </nav>
+    <a class="home" href="https://www.thunderfront.co">前往官方網站 →</a>
+    <footer>© 2026 Thunder Innovation Co.</footer>
+  </main>
+</body>
+</html>
